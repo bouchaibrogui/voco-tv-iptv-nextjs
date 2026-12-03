@@ -17,6 +17,7 @@ export const metadata: Metadata = {
     canonical: 'https://voco-tv-iptv.com/',
     languages: { en: 'https://voco-tv-iptv.com/' },
   },
+  other: { 'msvalidate.01': 'E37583D7AAC066138F23618DBD2D9E87' },
   openGraph: {
     type: 'website',
     url: 'https://voco-tv-iptv.com/',
