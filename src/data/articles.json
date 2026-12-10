@@ -9601,5 +9601,453 @@
         "a": "Voco TV publishes 12-month multi-device plans: Premium at $159.99 for 2 devices, $224.99 for 3 and $269.99 for 4; Basic at $109.99, $159.99 and $199.99. For Helix IPTV, simultaneous screen limits could not be verified and may differ between sellers. Ask how many screens can stream at the same time on the quoted price, and what an extra screen costs, before paying."
       }
     ]
+  },
+  {
+    "slug": "voco-tv-on-ipad",
+    "title": "Voco TV on iPad: How to Watch, Set Up Apps and Try It Free",
+    "metaTitle": "Voco TV on iPad: Setup and Trial",
+    "metaDescription": "Learn how voco tv on ipad works with iPadOS player apps, Xtream or M3U login, AirPlay, data tips and a free 24-hour trial with no card required today.",
+    "keyword": "voco tv on ipad",
+    "quick": "Watching voco tv on ipad takes a compatible player app from the App Store and the login details supplied after you start a trial or place an order. There is no separate Voco app to hunt for. Install a player that supports Xtream Codes or M3U, enter the server address, username and password exactly as sent, let the channel list load, and test live TV, films and series on your own Wi-Fi before paying.",
+    "date": "2026-12-10",
+    "image": "/blog-voco-39.jpg",
+    "intent": "informational",
+    "source": "voco-tv-iptv.com",
+    "full": true,
+    "blocks": [
+      {
+        "text": "An iPad makes a surprisingly good second television. The screen is large enough for football from the kitchen table, light enough to carry to bed, and sharp enough that a decent HD stream looks clean at arm's length. Watching voco tv on ipad follows that same logic, provided you understand one point from the start: the service arrives as login details for a player app, not as a single branded app you download and open. Once that is clear, setup is mostly typing three lines correctly and giving the guide a minute to load.",
+        "type": "p"
+      },
+      {
+        "text": "That distinction matters because App Store searches can send people in circles. You may find players with similar names, old screenshots, or apps that expect a playlist file rather than a username and password. None of that means your subscription is broken. It means the iPad needs the right front door. A modern IPTV player handles the channel list, programme guide, favourites, catch-up sections where available, and the film and series libraries in one place, while Voco supplies the account behind it.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "How to set up voco tv on ipad step by step",
+        "type": "h"
+      },
+      {
+        "text": "Start with the trial or order first, because the login details are supplied after that step. Then update iPadOS if an update is waiting, join a stable Wi-Fi network, and install a reputable IPTV player from the App Store that supports Xtream Codes login. IPTV Smarters-type players are the familiar example many households already know, although the exact app you choose should be one that is currently listed, updated recently, and clear about how it handles playlists. Avoid sideloading profiles or mystery configuration files from random websites; an iPad should not need them for this job.",
+        "type": "p"
+      },
+      {
+        "text": "Open the player and choose the Xtream Codes or Xtream API option if it is offered. Type the server URL, username and password exactly as supplied, watching capital letters, numbers that look like letters, and any trailing slash in the address. Copy and paste from the message where possible, because one wrong character usually produces a blunt login error. Give the profile a plain name such as Home or iPad, save it, and wait while live channels, movies and series populate. On a first load that pause can feel long; closing the app halfway through only makes it start again.",
+        "type": "p"
+      },
+      {
+        "text": "Some players prefer an M3U playlist instead. In that case, paste the full M3U link into the playlist or URL field, name it, and let the app download the list and guide data. The [Voco TV M3U playlist guide](/blog/voco-tv-m3u-playlist) explains the difference in more detail, but the practical rule is simple: use Xtream login when your player supports it, because categories and series are usually tidier, and keep M3U as the fallback for simpler players. Do not edit the link, shorten it, or remove the parts after the question mark.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Choosing a player app that suits the iPad",
+        "type": "h"
+      },
+      {
+        "text": "A good player feels boring in the best way. Search should find a channel without a spelling test, favourites should survive an app restart, and the guide should show what is on now rather than a grid of blanks. Look for parental controls if children use the tablet, a clear settings page for buffer or decoder choices, and support for Picture in Picture if you like keeping a match in a corner while answering messages. Reviews help, but check the date of the latest update too; a player abandoned for years can break after an iPadOS release.",
+        "type": "p"
+      },
+      {
+        "text": "Free players often show adverts or limit features, while paid versions may remove ads and add better guide handling. That payment, if you make one, goes to the app developer and is separate from your Voco subscription, so read the App Store price screen carefully. Test the free version during the trial first. If channel switching is slow on your model, the guide never loads, or audio drifts out of sync on several channels, try another player before blaming the stream. The app is the remote control, the menu and the decoder all at once.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "What you can watch and what it costs",
+        "type": "h"
+      },
+      {
+        "text": "Premium is the larger catalogue: 57,000+ channels, 185,000+ movies and 49,000+ series, with 4K/8K quality where the source and your screen support it. Basic is the smaller, cheaper tier, with 10,000+ channels, 80,000 VOD titles and HD/FHD quality. On most iPads, FHD already looks crisp because you sit close to a screen that is far smaller than a living-room television. Premium makes more sense when the same account also feeds a big TV, when you want the wider channel list, or when several people watch different things at once.",
+        "type": "p"
+      },
+      {
+        "rows": [
+          [
+            "Plan",
+            "1 month",
+            "3 months",
+            "6 months",
+            "12 months"
+          ],
+          [
+            "Premium",
+            "$19.99",
+            "$49.99",
+            "$79.99",
+            "$99.99"
+          ],
+          [
+            "Basic",
+            "$14.99",
+            "$24.99",
+            "$39.99",
+            "$59.99"
+          ],
+          [
+            "Premium 12 months, 2 devices",
+            "$159.99",
+            "Premium 12 months, 3 devices",
+            "$224.99",
+            "Premium 12 months, 4 devices $269.99"
+          ],
+          [
+            "Basic 12 months, 2 devices",
+            "$109.99",
+            "Basic 12 months, 3 devices",
+            "$159.99",
+            "Basic 12 months, 4 devices $199.99"
+          ],
+          [
+            "Catalogue",
+            "Premium: 57,000+ channels",
+            "185,000+ movies",
+            "49,000+ series",
+            "4K/8K where supported"
+          ],
+          [
+            "Catalogue",
+            "Basic: 10,000+ channels",
+            "80,000 VOD",
+            "HD/FHD",
+            "Smaller channel list"
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "text": "Read the device count before you buy, not after an argument over the Saturday match. A one-device plan suits a single iPad used by one person. A household where the tablet, a television and a phone all run at the same time needs a multi-device option, and the 12-month prices above show why people often plan that way. If the iPad is only for travel and the main screen sits at home, test during the trial whether your viewing really overlaps. Paying for screens nobody uses is no smarter than paying for channels nobody opens.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Screen quality, AirPlay and watching on a bigger TV",
+        "type": "h"
+      },
+      {
+        "text": "iPad displays reward a clean source. News graphics, football pitches and dark film scenes show compression problems quickly, especially on the larger Pro and Air models. If a channel offers HD and FHD versions, try both; the sharper one is not always the steadier one on a busy evening network. Brightness matters too. A stream that looks washed out beside a sunny window may look perfectly fine with the brightness raised and True Tone left on, while night viewing is easier with the brightness lowered rather than the stream quality reduced.",
+        "type": "p"
+      },
+      {
+        "text": "AirPlay turns the tablet into a handy controller for the living room. Start the programme on the iPad, tap the AirPlay icon in the player or Control Centre, and choose your Apple TV or compatible television on the same Wi-Fi network. Some players handle AirPlay better than others, and a few restrict it, so test it during the trial with the exact channels you care about. If the television will be the main screen every night, a direct setup there may suit you better; the [Voco TV on Apple TV guide](/blog/voco-tv-on-apple-tv) covers that route.",
+        "type": "p"
+      },
+      {
+        "text": "Picture in Picture is where the iPad quietly beats a phone. Shrink a live match to a floating window, check messages or a recipe, then tap back to full screen. Split View and Slide Over work well for scores, email or notes beside the player, although two heavy apps at once can make an older iPad warm and less smooth. Turn the tablet sideways for sport and films, keep the case stand steady, and use headphones on a train or in a shared room. Small habits like these decide whether tablet viewing feels relaxed or makeshift.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Wi-Fi, cellular data, storage and battery",
+        "type": "h"
+      },
+      {
+        "text": "Wi-Fi should be your default. Live television is a continuous stream, and higher quality settings use noticeably more data than a web page or a song. A cellular iPad can handle a match on the move, but a long film in FHD can eat through a modest data allowance faster than people expect. Check your mobile plan, watch the iPadOS data counter after a test session, and lower the stream quality when you are away from home. Hotel and airport Wi-Fi can also be slow or block streaming traffic, so do not judge the service on a captive portal alone.",
+        "type": "p"
+      },
+      {
+        "items": [
+          "Use home Wi-Fi for the first test, close to the router, before trying another room or network.",
+          "On cellular, start with HD rather than the highest quality and check data use after 30 minutes.",
+          "Keep at least a few gigabytes free so iPadOS, the player cache and guide data have room to work.",
+          "Charge while watching long films; a bright screen and constant Wi-Fi drain the battery steadily.",
+          "Restart the iPad if the player becomes sluggish after an update, then reload the playlist once.",
+          "Use headphones or a stand for travel, and download nothing unless your player and rights allow it."
+        ],
+        "type": "list"
+      },
+      {
+        "text": "Storage rarely blocks streaming itself, because the programme is not saved to the tablet, but a nearly full iPad causes odd behaviour everywhere. Guide data, posters and cache files need space, and iPadOS needs breathing room for updates. Delete old downloads, offload games nobody plays, and clear the player cache only if the app offers that setting and you know your login details are saved elsewhere. Battery life depends on screen brightness, model age and signal strength; a weak Wi-Fi signal makes the radio work harder, which is another reason a strong home network feels better.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Family use, children and everyday habits",
+        "type": "h"
+      },
+      {
+        "text": "In many homes the iPad is shared, and that changes the setup. Create a favourites list with the channels your household actually watches, hide categories nobody needs if the player allows it, and set a PIN for adult sections or settings. iPadOS Screen Time can limit app use and purchases, but it does not replace checking what a player shows on its home screen. For children, test the kids' channels yourself first, keep the tablet in a shared space for younger viewers, and make the volume limit sensible before handing over headphones.",
+        "type": "p"
+      },
+      {
+        "text": "For adults, the iPad shines in the in-between moments: news with breakfast, a series episode in bed, sport while someone else uses the main television. That is also where a tidy guide matters more than a huge channel count. Nobody wants to scroll past hundreds of channels to find the one match starting now. Spend ten minutes on favourites during the trial, learn the search button, and check whether recently watched programmes are easy to resume. Those small tests tell you more than any feature list written in a store description.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Start with the free 24-hour trial",
+        "type": "h"
+      },
+      {
+        "text": "The sensible order is trial first, money second. The free 24-hour trial needs no card, and it gives you a full day to test your iPad model, your player app, your Wi-Fi and the channels you genuinely watch. Message WhatsApp on +212 604 034 330 with the exact words: hello voco-tv-iptv.com, I want to start my 24-hour free trial. Then install the player, enter the supplied details, and use the tablet the way you normally would, including an evening session when the home network is busy. The [Voco TV free trial page](/blog/voco-tv-free-trial) explains the offer in full.",
+        "type": "p"
+      },
+      {
+        "text": "Use that day properly. Test a live sports channel, a news channel, one film and one series episode. Try AirPlay if you own an Apple TV, Picture in Picture if you multitask, and a room far from the router if that is where you will sit. Note any channel that buffers repeatedly and whether a lower quality version runs cleanly. If everything works on your own iPad and your own network, the paid decision becomes simple. If it does not, you have learned that without paying for a year first.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Troubleshooting common iPad problems",
+        "type": "h"
+      },
+      {
+        "text": "Buffering usually points to the network, the chosen quality, or a busy player cache rather than the iPad itself. Move closer to the router, pause large downloads elsewhere in the house, restart the router if every device is struggling, and try the HD version of the same channel. Close background apps on an older model and make sure iPadOS and the player are updated. If one channel stutters while others run cleanly, note the channel name and time; that detail helps support far more than a general complaint that television is slow.",
+        "type": "p"
+      },
+      {
+        "text": "Login errors are normally typing errors. Check the server address for a missing letter, confirm the username and password have no extra space at the end, and make sure you chose Xtream login rather than an M3U field, or the reverse. A blank guide can mean the guide data has not finished loading, the player needs a refresh, or the time zone in the app is wrong. No sound may be the silent switch on older models, a Bluetooth headphone still connected in another room, or an audio track choice inside the player. Work through the simple causes in order.",
+        "type": "p"
+      },
+      {
+        "text": "An iPad will not replace a large television for a family film night, and it does not need to. As a personal screen, a travel screen and a second screen during busy evenings, it is hard to beat: instant on, easy to carry, and good enough that picture quality stops being the argument. Set it up with a solid player, respect the data use on cellular, keep favourites tidy, and judge the whole thing during the free trial on your own network. That is the honest test, and it is the one that matters before any subscription begins.",
+        "type": "p"
+      }
+    ],
+    "faq": [
+      {
+        "a": "You should not rely on finding a single branded Voco app in the App Store. The normal method is to install a compatible IPTV player app that supports Xtream Codes or M3U login, then enter the server address, username and password supplied after your trial or order. Keep those details safe, because reinstalling the player means entering them again.",
+        "q": "Is there an official Voco TV app for iPad?"
+      },
+      {
+        "a": "Choose a currently updated App Store player that supports Xtream Codes login, a programme guide, favourites and Picture in Picture. IPTV Smarters-type players are a familiar starting point, but test the free version during your trial and check search, channel switching, AirPlay and audio sync on your own iPad model before paying for any premium app features.",
+        "q": "Which player app should I use on iPadOS?"
+      },
+      {
+        "a": "Often yes, if the player app supports AirPlay and the iPad and Apple TV or compatible television are on the same Wi-Fi network. Start playback, tap the AirPlay icon, and choose the television. Test this during the free trial, because player apps differ, and a direct Apple TV setup may be smoother if the television is your main screen.",
+        "q": "Can I AirPlay Voco TV from an iPad to a television?"
+      },
+      {
+        "a": "It depends on stream quality and viewing time, and live television uses far more than browsing. Use Wi-Fi where possible, choose HD rather than the highest setting on mobile data, and check the iPadOS data counter after a 30-minute test. That gives you a real figure for your plan instead of a guess before a long journey.",
+        "q": "How much data does watching on a cellular iPad use?"
+      },
+      {
+        "a": "Yes. The free trial runs for 24 hours and needs no card. Message WhatsApp on +212 604 034 330 with: hello voco-tv-iptv.com, I want to start my 24-hour free trial. Use the day to test live channels, films, series, AirPlay, Picture in Picture and your home Wi-Fi at the time you normally watch.",
+        "q": "Can I try Voco TV on my iPad before paying?"
+      }
+    ]
+  },
+  {
+    "slug": "voco-tv-vs-catchon-tv",
+    "title": "Voco TV vs CatchON TV: Which One Should You Pay For?",
+    "metaTitle": "Voco TV vs CatchON TV: Honest Comparison",
+    "metaDescription": "voco tv vs catchon tv compared honestly: Voco prices from $14.99, 57,000+ channels, free 24-hour trial, and the questions to ask any CatchON seller first.",
+    "keyword": "voco tv vs catchon tv",
+    "quick": "The honest voco tv vs catchon tv answer starts with paperwork. Voco publishes its prices here: Basic from $14.99 a month, Premium from $19.99, with 57,000+ channels and 185,000+ movies on Premium, plus a free 24-hour trial with no card. For CatchON TV, we have no verified official price, channel count or trial terms to print, so any seller quote needs to arrive in writing before you pay a cent.",
+    "date": "2026-12-10",
+    "image": "/blog-voco-40.jpg",
+    "intent": "informational",
+    "source": "voco-tv-iptv.com",
+    "full": true,
+    "blocks": [
+      {
+        "type": "p",
+        "text": "A voco tv vs catchon tv comparison sounds simple until you try to put two price lists side by side. On this site, Voco TV puts its numbers in plain view: two tiers, Basic and Premium, set prices for one, three, six and twelve months, and a free 24-hour trial that needs no card. CatchON TV reaches most buyers through individual sellers and reseller pages, and we could not verify an official CatchON price list, channel count, library size or trial offer from a source we trust. That gap shapes everything below."
+      },
+      {
+        "type": "p",
+        "text": "So this is not a fake shootout with invented figures dressed up as research. It is a buyer's checklist built around one side's published numbers and the written answers you should demand from the other side. If a CatchON seller gives you clear answers, a fair price and a proper test on your own television, you can compare like with like. If the answers stay vague, that tells you plenty before any money moves."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Comparing voco tv vs catchon tv on price"
+      },
+      {
+        "type": "p",
+        "text": "Voco Premium costs $19.99 for one month, $49.99 for three months, $79.99 for six months and $99.99 for twelve months on a single device. Households that need more screens can take twelve months on two devices for $159.99, three devices for $224.99 or four devices for $269.99. Those are the figures printed on this site, and you can check them again on the [Voco TV price page](/blog/voco-tv-price) before ordering. No seller chat is needed just to learn what a year costs."
+      },
+      {
+        "type": "p",
+        "text": "Voco Basic sits lower: $14.99 for one month, $24.99 for three months, $39.99 for six months and $59.99 for twelve months. The twelve-month multi-device versions cost $109.99 for two devices, $159.99 for three devices and $199.99 for four devices. Basic suits a spare-room television or a viewer who mainly wants live channels in HD and Full HD. Premium is the tier most sports and film watchers will look at first, for reasons covered further down."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Voco plan",
+            "1 month",
+            "3 months",
+            "6 months",
+            "12 months",
+            "12 months, 2 devices",
+            "12 months, 3 devices",
+            "12 months, 4 devices"
+          ],
+          [
+            "Premium",
+            "$19.99",
+            "$49.99",
+            "$79.99",
+            "$99.99",
+            "$159.99",
+            "$224.99",
+            "$269.99"
+          ],
+          [
+            "Basic",
+            "$14.99",
+            "$24.99",
+            "$39.99",
+            "$59.99",
+            "$109.99",
+            "$159.99",
+            "$199.99"
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Now place a CatchON quote next to that table, but only a quote you can keep. A voice note saying a year is cheap is worth nothing if the term turns out to be shorter, the device count lower or the renewal price higher. Ask the seller to type the total, the exact number of months, the number of devices that can watch at the same time, and what renewal will cost. Screenshot the exchange. A seller who will not write those four things down is asking you to buy on trust alone."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "What Voco publishes, and what to ask a CatchON seller"
+      },
+      {
+        "type": "p",
+        "text": "Published numbers do not prove a service is good. They do make a service accountable. When a price, a channel count and a trial offer sit on a public page, a buyer can point to them later and ask why the delivered account looks different. Private quotes drift. One buyer hears one figure, the next hears another, and neither can show what was promised. That is why the questions below matter more than any sales pitch about a huge library or a special offer ending tonight."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Price in writing: the full total you will pay today, in a named currency, with any activation or setup fee stated separately rather than added later.",
+          "Term in writing: the start date, the end date and the exact number of months included, so a twelve-month promise cannot quietly become something shorter.",
+          "Devices in writing: how many televisions, sticks or phones can stream at the same time, and whether a second home or a travelling laptop counts against that limit.",
+          "Channels in writing: the live channel count being claimed, the countries and sports categories included, and whether the channels you actually watch are named rather than implied.",
+          "Guide and catch-up in writing: whether an electronic programme guide is included, how far ahead it runs, and whether catch-up or recording features exist on your device.",
+          "Trial in writing: whether you can test before paying, for how long, on which device, and whether card details are demanded before the test even starts.",
+          "Refund terms in writing: what happens if the login never works, who you contact, what proof they want, and how any refund would be paid back to you."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Read that list again and notice how ordinary it is. None of it asks a seller to reveal trade secrets. A bank, a phone shop or a gym would answer every line without blinking. If a CatchON seller answers all seven clearly and the total undercuts Voco for the same term and device count, you have a real contender. If three answers come back as emojis and a payment link, walk away and test the service that shows its prices in public."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Channels, films and series: numbers you can check"
+      },
+      {
+        "type": "p",
+        "text": "Voco Premium lists 57,000+ live channels, 185,000+ movies and 49,000+ series, with picture quality running through HD and Full HD up to 4K and 8K where the source and your screen support it. Voco Basic lists 10,000+ channels and 80,000 video-on-demand titles in HD and Full HD. Those are big claims, and big claims deserve a test rather than applause. The trial evening is when you search for your own channels, your own films and the series your household argues about."
+      },
+      {
+        "type": "p",
+        "text": "For CatchON, we are printing no channel count and no library size, because we have no verified official figure to stand behind. Sellers may quote numbers in chat, and those numbers may even be sincere, but sincerity is not verification. Ask which channel groups are included for your country, whether the sports channels you need carry English commentary, and whether films arrive with subtitles in your language. Then test those exact channels during any trial the seller offers, at the hour you normally watch."
+      },
+      {
+        "type": "h",
+        "level": 3,
+        "text": "The sports night test"
+      },
+      {
+        "type": "p",
+        "text": "Sports expose weak services faster than any film library. Pick a live match, ideally one with a crowd, fast camera pans and a score graphic in the corner. Watch ten minutes without touching the remote. Does the picture hold its sharpness when play speeds up? Does the sound stay in step with the whistle? Does the stream drop to a blur every time the camera cuts to a wide shot? Check the guide listing too: a correct kick-off time and channel name save real frustration on a busy Saturday."
+      },
+      {
+        "type": "p",
+        "text": "Run the same match test on both services if you can. With Voco, the free trial gives you that evening at no cost. With CatchON, the seller's answer on trial terms decides whether a fair test is even possible. A seller who refuses any test before a twelve-month payment is asking for a leap of faith that Voco does not ask for. That difference alone can settle the choice for cautious buyers, whatever the quoted price says."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Picture quality, buffering and your own internet"
+      },
+      {
+        "type": "p",
+        "text": "Premium's 4K and 8K labels only matter if three things line up: the channel or film is actually supplied at that quality, your television can display it, and your internet connection can carry it through a busy evening. A 4K film on a wired connection in a quiet house is one thing. The same film over weak Wi-Fi, with two children gaming upstairs and a microwave running, is another. Judge both services on your real setup, not on a shop demo or a seller's screenshot."
+      },
+      {
+        "type": "p",
+        "text": "Basic's HD and Full HD ceiling is honest positioning for smaller screens. On a 32-inch bedroom television or a tablet, Full HD looks perfectly fine, and the lower price reflects the smaller channel list. On a 65-inch living-room screen, soft pictures show. That is why the tier choice matters as much as the brand choice: a cheap plan that looks fuzzy on your main screen will annoy you every single night, while the right tier disappears into the background."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Devices in a real house"
+      },
+      {
+        "type": "p",
+        "text": "Most households are a patchwork: a Firestick in the living room, a Samsung or LG smart TV in the bedroom, an Android TV box that somebody bought on sale, and an iPhone that ends up playing football in the kitchen. Before paying either side, name your exact devices to the seller and get a yes or no for each one. Ask which app you will install, whether the login is a username and password or a playlist link, and what happens when you replace a television next year."
+      },
+      {
+        "type": "p",
+        "text": "Device count deserves the same plain treatment. One device at a time is fine for a single viewer. It becomes a nightly argument when a partner wants a film while the match is on. Voco's twelve-month plans spell out two, three and four device versions for both tiers, so the cost of peace in the house is printed in the table above. A CatchON quote should state its simultaneous-device limit just as clearly, in the same message as the price."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Trial first, money second"
+      },
+      {
+        "type": "p",
+        "text": "The strongest card in Voco's hand is simple: a free 24-hour trial, no card required. You install the app, log in, and spend an evening checking channels, guide, picture and sound on your own screens. Our [Voco TV free trial guide](/blog/voco-tv-free-trial) explains how to request it and what to test while the clock runs. Twenty-four hours will not reveal everything about a year-long subscription, but it will reveal dead channels, wrong languages and buffering that no brochure mentions."
+      },
+      {
+        "type": "p",
+        "text": "To start that trial, message WhatsApp on +212 604 034 330 with the exact words: hello voco-tv-iptv.com, I want to start my 24-hour free trial. Then use the evening properly. Test at peak time, not at midday when every network is quiet. Open the channels you pay for in your head already: your news, your football, your films, the children's channels that keep a Saturday morning calm. Write down anything missing while you still owe nobody a penny."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Payment, refunds and the paper trail"
+      },
+      {
+        "type": "p",
+        "text": "However you pay, keep the receipt, the seller's name, the promised term and the login details in one folder. Screenshots of the chat belong there too. If a dispute starts in month four, that folder is the difference between a clear complaint and a foggy memory. Our [is Voco TV legit](/blog/is-voco-tv-legit) page looks at the trust questions buyers ask about this site, and the same questions apply to any CatchON seller: who are you, where is the price printed, and what exactly happens if the service stops?"
+      },
+      {
+        "type": "p",
+        "text": "Refund promises need special care. We are not printing a refund window for either side here, because a number copied from a sales chat is not a policy. Ask both sides, in writing, what happens if the account never activates, if channels vanish, or if the service ends early. A careful answer with conditions is worth more than a cheerful guarantee with none. Conditions can be judged. Cheerfulness cannot be cashed in when something breaks."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Who should pick which?"
+      },
+      {
+        "type": "p",
+        "text": "Pick Voco if you want printed prices, a known channel and library claim to test, and a free evening on your own television before paying. Premium at $99.99 for twelve months, or $159.99 for two devices, is easy to budget because the renewal conversation starts from a public figure. Basic at $59.99 for twelve months suits lighter viewing. Either way, you know the shape of the deal before the first message is sent, and that calm is worth something."
+      },
+      {
+        "type": "p",
+        "text": "Consider CatchON only when a seller matches that clarity: written price, written term, written device limit, named channel groups, a real trial on your device and written refund terms. If the total then beats Voco for the same months and screens, and your test evening runs cleanly through a live match and a film, the saving is real and you can take it with open eyes. What you should not do is pay a year upfront for answers that were never given."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "The bottom line"
+      },
+      {
+        "type": "p",
+        "text": "This comparison ends where it began: with paperwork. Voco publishes Basic from $14.99 and Premium from $19.99, lists 57,000+ channels, 185,000+ movies and 49,000+ series on Premium, and lets you test free for 24 hours with no card. CatchON may suit some buyers through a good seller, but we have no verified official figures to print, so the burden of proof sits with whoever quotes you a price. Make them carry it in writing, test hard, and only then decide."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is Voco TV cheaper than CatchON TV?",
+        "a": "Nobody can honestly say without a written CatchON quote, because we have no verified official CatchON price list to compare against. Voco's printed prices run from $14.99 for one month of Basic and $19.99 for one month of Premium up to $99.99 for twelve months of Premium on one device. Ask a CatchON seller for the total, term and device limit in writing, then compare that figure against the Voco table for the same months and screens."
+      },
+      {
+        "q": "Does Voco TV offer a free trial?",
+        "a": "Yes. Voco offers a free 24-hour trial with no card required, so you can install the app and test channels, picture quality, sound and the programme guide on your own television before paying. Message WhatsApp on +212 604 034 330 with the words: hello voco-tv-iptv.com, I want to start my 24-hour free trial. Use the trial at peak viewing time, ideally during a live match, rather than in a quiet midday hour."
+      },
+      {
+        "q": "How many channels does CatchON TV have?",
+        "a": "We are not printing a CatchON channel count, because we could not verify an official figure from a source we trust, and seller claims can vary from chat to chat. Ask the seller to state the count and the channel groups in writing, naming the sports, news and entertainment channels you actually watch. For comparison, Voco Premium lists 57,000+ live channels and Voco Basic lists 10,000+ channels, and both claims can be tested during the free trial."
+      },
+      {
+        "q": "Which devices should I test before paying?",
+        "a": "Test the exact screens your household uses every week: the Firestick in the living room, a Samsung or LG smart TV, an Android TV box, and an iPhone if anyone watches on a phone. Confirm with the seller, in writing, that each device is supported and which app you will install. Also confirm how many devices can stream at the same time, because a one-device limit causes arguments in a busy house."
+      },
+      {
+        "q": "What should I ask a CatchON seller before paying?",
+        "a": "Ask for seven things in writing: the full price, the exact term with start and end dates, the simultaneous device limit, the channel count and groups, programme guide and catch-up details, trial terms, and refund terms if the account never works. Keep screenshots of the answers with your receipt. If a seller refuses to write these basics down, or demands a year upfront with no test, choose the service that publishes its prices and offers a free trial instead."
+      }
+    ]
   }
 ]
