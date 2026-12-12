@@ -10533,5 +10533,490 @@
         "q": "Why is Voco TV buffering on my MacBook?"
       }
     ]
+  },
+  {
+    "blocks": [
+      {
+        "text": "The voco tv xtream codes login confuses people for one simple reason: it is not a website you visit, and it is not a single code you punch in once. It is a set of three details — a username, a password and a server address — that you type into a player app on your Firestick, smart TV, Android box, phone or tablet. The app then talks to the server, checks who you are, and pulls down the live channels, the movie and series library, and the programme guide. Get one character wrong and the app will sit there spinning, or throw a blunt error like \"Failed to connect\" or \"Invalid details\", even though your subscription is perfectly fine.",
+        "type": "p"
+      },
+      {
+        "text": "Xtream Codes started life as the name of the panel software many IPTV providers used to manage accounts, and the name stuck. Today \"Xtream Codes login\" or \"Xtream Codes API\" simply means this three-field way of signing in, as opposed to pasting one long M3U playlist link. Almost every decent player supports it, and for most households it is the better of the two routes: categories stay organised, the guide fills in properly, series keep their seasons and episodes in order, and when the provider adds channels they appear on their own instead of waiting for you to reload a playlist file by hand.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "voco tv xtream codes login: the three details you receive",
+        "type": "h"
+      },
+      {
+        "text": "Your username and password are generated for your line when the trial or the paid plan is set up. They are usually a short mix of letters and numbers, and they are case-sensitive, which matters more than people expect. A password that begins with a lowercase letter will fail if your TV keyboard quietly capitalises the first character, the way phone keyboards love to do. The same goes for a trailing space copied in by accident when you paste from a chat message. The server does not trim your typing or guess what you meant. It compares exactly what the app sends against what is on the account, character for character, and anything extra counts as a different password.",
+        "type": "p"
+      },
+      {
+        "text": "The third field, the server URL, is where most failed logins are born. It is an address that begins with http:// and normally ends with a colon followed by a port number, in the shape http://server-address:port. Leave off the http:// part and some apps refuse the entry outright. Leave off the port and the app knocks on the wrong door, so the login times out even with a correct username and password. Add a trailing slash at the end and a few players accept it happily while others reject the whole thing. The safe rule is dull but reliable: copy the address exactly as it was sent to you, nothing added, nothing trimmed, and if you are typing it with a TV remote, read it back slowly before you press login, because one swapped digit in the port looks identical at sofa distance.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Where your login details come from",
+        "type": "h"
+      },
+      {
+        "text": "You do not invent these details and you do not find them on a public page. They are created for your own line and sent to you on WhatsApp once your free 24-hour trial or your paid subscription is activated. That message is worth keeping. Screenshot it, star it, or save it somewhere you can find again, because you will need the same three fields every time you set up a new device, reinstall a player after a factory reset, or move the subscription from the living room TV to a Firestick in the bedroom. People lose more evenings hunting for an old chat than they ever lose to actual technical faults.",
+        "type": "p"
+      },
+      {
+        "text": "If you have not got a line yet, the trial is the honest way to test the whole chain before money changes hands. Message WhatsApp on +212 604 034 330 with \"hello voco-tv-iptv.com, I want to start my 24-hour free trial.\" and say which device you plan to watch on. The details that come back are the same format a paying customer receives, so the login you practise with during the trial is the login you will use afterwards. Test it at the hour you normally watch, on the connection you normally use, with the player you actually like. A login that works at noon on a phone tells you little about a Saturday night match on the big screen.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Xtream Codes login or M3U playlist: what changes",
+        "type": "h"
+      },
+      {
+        "text": "An M3U login is a single long web address with your username and password buried inside it. Paste it into a player and the app downloads a playlist file. That works, and for some older apps it is the only option, but the file is a snapshot. Channel groups can arrive in a jumble, series episodes sometimes flatten into one long list, and the guide data depends on the app matching names correctly. The [Voco TV M3U playlist](/blog/voco-tv-m3u-playlist/) route still has its place on hardware that cannot do better, yet it asks more housekeeping of you over the months.",
+        "type": "p"
+      },
+      {
+        "text": "The Xtream route keeps a live conversation with the server instead. The player asks for categories, then channels inside each category, then guide data for the hours ahead, so the menus look the way the provider arranged them: sports together, news together, movies sorted by year or genre depending on the app. Catch-up, where a channel offers it, and favourites that survive a restart are also handled far more gracefully. The trade-off is that three fields give you three chances to mistype, while an M3U link is one paste. In practice, once the Xtream login is saved in the app, you never type it again, so the careful five minutes at setup buys you the tidier everyday experience.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Entering the details in IPTV Smarters Pro",
+        "type": "h"
+      },
+      {
+        "text": "IPTV Smarters Pro is the player most people meet first, and its wording sets the pattern. On the opening screen, choose \"Login with Xtream Codes API\" — not \"Load Your Playlist or File/URL\", which is the M3U door and will reject your three details no matter how carefully you type them. Smarters then asks for a name for the profile, which can be anything you like, such as \"Living room\", followed by the username, the password and the server URL. Fill all four boxes, press \"Add User\", and give it a moment: the first load pulls the full channel list and guide, so a short wait on a slow connection is normal, not a failure. If you still need the app itself, the [Voco TV app download](/blog/voco-tv-app-download/) walkthrough covers where to get it for each device.",
+        "type": "p"
+      },
+      {
+        "level": 3,
+        "text": "TiviMate on Firestick and Android TV",
+        "type": "h"
+      },
+      {
+        "text": "TiviMate, the favourite on Firesticks and Android TV boxes, hides the same choice one layer deeper. Open Settings, go to Playlists, then \"Add playlist\", and pick \"Xtream Codes\" from the list of sources. You get fields for the server address, username and password, plus a playlist name you can leave as it is. TiviMate is fussy about the address format in a helpful way: it wants the full http:// address with the port, exactly as sent. After it connects, let it finish downloading the guide before you judge it. The channel list appears first and the programme information fills in behind it, and closing the app halfway through that first sync is a classic reason the guide looks empty on day one.",
+        "type": "p"
+      },
+      {
+        "level": 3,
+        "text": "IBO Player on Samsung and LG smart TVs",
+        "type": "h"
+      },
+      {
+        "text": "IBO Player works a little differently, and knowing that saves a confused half hour. On many Samsung and LG sets, IBO Player shows a MAC address and a Device Key on screen, and the playlist is attached to that device from outside the TV, rather than typed in with the remote. Where the version on your TV offers an Xtream Codes option, the same three fields apply: username, password, and the server URL with its port. Where it only shows the MAC and Device Key, send those two values on WhatsApp instead of hunting for a login form that your build does not have. Either way, the subscription behind it is the same line; only the handshake changes.",
+        "type": "p"
+      },
+      {
+        "level": 3,
+        "text": "GSE Smart IPTV and XCIPTV",
+        "type": "h"
+      },
+      {
+        "text": "GSE Smart IPTV, common on iPhones and iPads, puts the option under Remote Playlists, where the plus button offers \"Add Xtream-Codes API\" alongside the M3U choices. Name the playlist, then enter the server address, username and password in the three boxes. XCIPTV on Android follows the Smarters pattern closely: pick the Xtream Codes login on the first screen, fill in the same fields, and sign in. Both apps remember the profile afterwards, and both will happily store a second profile if your plan covers another device, which is handy when the bedroom TV runs a different player from the one downstairs. Whichever app you choose, the rule about exact copying does not change, and neither does the port at the end of the address.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "When the login fails: the usual culprits",
+        "type": "h"
+      },
+      {
+        "text": "A failed login feels personal, but it is almost always mechanical. Before you assume the line is dead, work through the short list of things that actually go wrong in living rooms every week. Our fuller [Voco TV login not working](/blog/voco-tv-login-not-working/) checklist covers the rarer cases, yet these seven checks settle the great majority of \"invalid details\" and \"failed to connect\" messages without anyone touching your account.",
+        "type": "p"
+      },
+      {
+        "items": [
+          "Wrong door chosen: you picked the M3U or playlist URL option but typed Xtream details, or the reverse. Go back and select \"Login with Xtream Codes API\" or \"Xtream Codes\" before re-entering anything.",
+          "Missing port: the server URL ends at the address with no colon and number after it. The port is part of the address, not an optional extra, and the login will time out without it.",
+          "Missing http:// prefix: some apps add it for you, many do not. If the field is empty at the front, type http:// exactly as it appears in the message you were sent.",
+          "Capitalised first letter: phone and TV keyboards autocapitalise, so a password starting with a small letter gets sent with a capital. Turn off auto-capitalisation or correct the first character by hand.",
+          "Trailing space or slash: a space pasted after the password, or a slash added after the port, makes the entry a different string. Delete anything after the last real character.",
+          "Swapped fields: username in the password box and password in the username box happens more than anyone admits, especially with a remote control. Read the labels, not just the boxes.",
+          "Old details after a renewal or change: if your line was replaced or your plan moved, the old username may no longer exist. Use the most recent set sent on WhatsApp, not the first one you ever received."
+        ],
+        "type": "list"
+      },
+      {
+        "text": "Two habits prevent nearly all of this. First, where the device allows it, copy and paste from the WhatsApp message instead of retyping, then inspect the pasted text for a stray space at either end before saving. On a TV where pasting is awkward, type slowly and use the show-password eye icon if the app offers one, so you can see what the keyboard actually entered rather than what you intended. Second, change one thing at a time when you retry. If you fix the port, the capital letter and the trailing slash in a single attempt and it still fails, you have learned nothing about which field was wrong, and the next attempt starts from guesswork again.",
+        "type": "p"
+      },
+      {
+        "text": "There is also the dull possibility that the connection, not the login, is the problem. A player that cannot reach the internet reports errors that sound exactly like bad credentials. Open a browser or another streaming app on the same device and confirm the connection is alive, and if you run a VPN, try one login attempt with it switched off, since a misbehaving VPN route can block the server while everything else looks fine. If the details are right, the option is right and the connection is right, send a photo of the error screen on WhatsApp rather than a description of it. The exact wording tells the person helping you whether the server refused the credentials or never heard from the app at all, and those two faults have completely different fixes.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "What the subscription costs, whichever login you use",
+        "type": "h"
+      },
+      {
+        "text": "The login method does not change the price. Xtream Codes and M3U are two doors into the same subscription, and both tiers below start with the free 24-hour trial, so you can prove the login works on your own screen before paying for any of them. Premium carries the larger channel and library counts with 4K and 8K streams, while Basic covers HD and Full HD viewing for households that watch on one set and do not need the full catalogue. The 12-month multi-device plans are the ones to look at if the same login will live on the living room TV and a second screen upstairs.",
+        "type": "p"
+      },
+      {
+        "rows": [
+          [
+            "Plan",
+            "1 month",
+            "3 months",
+            "6 months",
+            "12 months",
+            "12 months, 2 devices",
+            "12 months, 3 devices",
+            "12 months, 4 devices"
+          ],
+          [
+            "Premium",
+            "$19.99",
+            "$49.99",
+            "$79.99",
+            "$99.99",
+            "$159.99",
+            "$224.99",
+            "$269.99"
+          ],
+          [
+            "Basic",
+            "$14.99",
+            "$24.99",
+            "$39.99",
+            "$59.99",
+            "$109.99",
+            "$159.99",
+            "$199.99"
+          ]
+        ],
+        "type": "table"
+      },
+      {
+        "text": "Device count is the part people trip over after a successful login. Signing in on a second screen does not stretch a one-device plan into two; the plan you bought decides how many devices can use the line, and the server enforces it. If the bedroom TV matters, the 2-device 12-month plans at $159.99 on Premium or $109.99 on Basic are cheaper than buying a second separate subscription later and juggling two usernames. Households with a TV, a Firestick and a tablet in regular use should look at the 3-device and 4-device rows instead of sharing one login around and wondering why a stream stops when someone else presses play.",
+        "type": "p"
+      },
+      {
+        "level": 2,
+        "text": "Keeping your details safe and sorted",
+        "type": "h"
+      },
+      {
+        "text": "Treat the username and password like the keys they are. Anyone holding all three fields can sign in as you, use up your device allowance, and leave you staring at a login error on your own television. Do not post them in forums, do not send them to strangers offering to \"test\" your line, and be wary of anyone selling ready-made logins in comment sections, since those details usually belong to somebody else and die without warning. Your own details, sent for your own trial or plan, are the only ones worth typing into a player.",
+        "type": "p"
+      },
+      {
+        "text": "A last bit of housekeeping pays off months later. When the login works, note which app you used on each device and keep the WhatsApp message with the three fields somewhere you can search. If you replace a TV or reset a Firestick next year, setup becomes a five-minute job instead of an archaeological dig through old chats. And if you are still at the deciding stage, start where everyone sensible starts: message +212 604 034 330 on WhatsApp with \"hello voco-tv-iptv.com, I want to start my 24-hour free trial.\", enter the details exactly as they arrive, and let your own screen, your own connection and your own evening viewing make the judgement.",
+        "type": "p"
+      }
+    ],
+    "date": "2026-12-12",
+    "faq": [
+      {
+        "a": "It is a way of signing into an IPTV player app with three details instead of one playlist link: a username, a password and a server URL that starts with http:// and ends with a port number. Apps such as IPTV Smarters Pro, TiviMate, IBO Player, GSE Smart IPTV and XCIPTV all offer it, usually labelled \"Login with Xtream Codes API\" or \"Xtream Codes\". Once the server accepts the details, the app loads your channels, movies, series and programme guide.",
+        "q": "What is an Xtream Codes login?"
+      },
+      {
+        "a": "They are created for your own line and sent to you on WhatsApp when your free 24-hour trial or paid subscription is activated. You do not choose the username or password yourself, and there is no public server address to copy from a website. Keep that WhatsApp message, because you will need the same three fields again whenever you set up another device or reinstall a player.",
+        "q": "Where do I get my Voco TV Xtream Codes login details?"
+      },
+      {
+        "a": "For most people, Xtream Codes. The player talks to the server directly, so categories stay organised, series keep their seasons and episodes in order, the programme guide fills in more reliably, and new channels appear without you reloading anything. An M3U link is one paste instead of three fields, which suits older apps that offer nothing else, but the playlist is a snapshot that needs more looking after over time.",
+        "q": "Xtream Codes or M3U: which login is better?"
+      },
+      {
+        "a": "Usually one small typing fault: the M3U option chosen instead of Xtream Codes, the port missing from the end of the server URL, the http:// prefix left off, a capital letter added to the start of the password by the keyboard, or a trailing space or slash pasted in by accident. Check those first, confirm the device is actually online, and use the most recent details sent on WhatsApp rather than an older set.",
+        "q": "Why does my Xtream Codes login keep failing?"
+      },
+      {
+        "a": "Only if your plan covers two devices. The login itself will type into any player, but the server enforces the device count on the plan you bought, so a one-device subscription will not happily run on the living room TV and a bedroom Firestick at the same time. The 12-month 2-device plans cost $159.99 on Premium and $109.99 on Basic, with 3-device and 4-device options above those.",
+        "q": "Can I use the same login on two devices?"
+      }
+    ],
+    "full": true,
+    "image": "/blog-voco-43-voco-tv-xtream-codes-login.jpg",
+    "intent": "informational",
+    "keyword": "voco tv xtream codes login",
+    "metaDescription": "Voco TV Xtream Codes login explained: the username, password and server URL you need, how to enter them in Smarters, TiviMate and IBO Player, plus login fixes.",
+    "metaTitle": "Voco TV Xtream Codes Login Explained",
+    "quick": "A voco tv xtream codes login is three details typed into a player app: a username, a password and a server URL that starts with http:// and ends with a port number. Pick the Xtream Codes option in IPTV Smarters Pro, TiviMate, IBO Player, GSE Smart IPTV or XCIPTV, enter all three exactly as sent on WhatsApp, and the channel list, movies, series and programme guide load from the server.",
+    "slug": "voco-tv-xtream-codes-login",
+    "source": "voco-tv-iptv.com",
+    "title": "Voco TV Xtream Codes Login: Username, Password and Server URL"
+  },
+  {
+    "slug": "voco-tv-catch-up-tv",
+    "title": "Voco TV Catch Up TV: How Replay Works on Every Player",
+    "metaTitle": "Voco TV Catch Up TV: Replay and Archive Guide",
+    "metaDescription": "Does Voco TV catch up TV work? Replay in TiviMate, Smarters and IBO Player, which channels support archive, how far back it goes, full prices and fixes.",
+    "keyword": "voco tv catch up tv",
+    "quick": "Yes, voco tv catch up tv works on supported channels through the replay or archive feature in your player. Open the TV guide in TiviMate, IPTV Smarters Pro or IBO Player, scroll back to a programme that has already aired, and select it to watch from the start. Availability and how far back the archive goes vary by channel, so major news, entertainment and sports channels are the safest bet. Premium starts at $19.99 a month and Basic at $14.99, and the 24-hour free trial lets you test replay on your own channels first.",
+    "date": "2026-12-12",
+    "image": "/blog-voco-44-voco-tv-catch-up-tv.jpg",
+    "intent": "informational",
+    "source": "voco-tv-iptv.com",
+    "full": true,
+    "blocks": [
+      {
+        "type": "p",
+        "text": "You missed the start of the match, the kids took over the television during the news, or a series episode aired while you were still on the train home. That is usually the moment people ask about voco tv catch up tv and whether a programme that has already finished can simply be played again. The short answer is yes on supported channels, through the replay or archive feature built into your player app. The longer answer matters more, because catch-up is not a magic library covering every channel on the list. It depends on the channel, on the guide data loaded in your app, and on the player you use to watch."
+      },
+      {
+        "type": "p",
+        "text": "Think of catch-up as a time machine attached to the TV guide. You open the guide, scroll back to a programme that aired earlier, select it, and the player asks the server for that broadcast from the archive. If the channel keeps an archive and the programme sits inside the window that channel offers, playback starts from the beginning. If the channel has no archive, the same button either does nothing or never appears at all. That difference explains most of the confusion around replay: two neighbours can use the same subscription, open two different channels, and get completely different results."
+      },
+      {
+        "type": "p",
+        "text": "This page walks through how replay works in TiviMate, IPTV Smarters Pro and IBO Player, which kinds of channels usually support it, how far back you can realistically go, and what to check when a programme refuses to play. It also separates catch-up from the movie and series library, because people mix those two up constantly, and they behave very differently when you are hunting for something you missed last night."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "How voco tv catch up tv actually works"
+      },
+      {
+        "type": "p",
+        "text": "Catch-up lives in the electronic programme guide, the EPG, not in a separate app. Your player downloads guide data that maps each channel to a schedule: BBC One at 18:00, the regional news at 18:30, a drama at 21:00, and so on. Channels that support replay flag their past programmes as available from the archive. When you select one of those past entries, the player builds a special stream address for that channel and that time slot, and the server sends the recorded broadcast instead of the live feed."
+      },
+      {
+        "type": "p",
+        "text": "That design has a practical consequence. If your guide is empty, out of date, or shifted by the wrong timezone, catch-up looks broken even when the archive itself is fine. A programme listed an hour late points the player at the wrong slice of the archive, so you land in the middle of the previous show or get an error. Before blaming replay, make sure the guide matches reality. Our [Voco TV EPG guide](/blog/voco-tv-epg-guide/) covers refreshing guide data and fixing offsets, and those two steps solve a surprising share of replay complaints."
+      },
+      {
+        "type": "p",
+        "text": "Pause and rewind on a live channel are related but not identical. Many players let you scrub back a short way inside a live stream, rather like a buffer. True catch-up goes further: it opens a finished programme from the guide and plays it start to finish, including adverts as they aired. You can usually pause it, and in some players you can fast-forward through parts you have already seen. What you cannot do is skip ahead past the point where the original broadcast had reached, for the obvious reason that the recording does not exist yet for a show still on air."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Replay in TiviMate, IPTV Smarters Pro and IBO Player"
+      },
+      {
+        "type": "h",
+        "level": 3,
+        "text": "TiviMate on Firestick and Android TV"
+      },
+      {
+        "type": "p",
+        "text": "TiviMate gives the cleanest catch-up experience of the three, which is one reason Firestick and Android TV owners gravitate towards it. Open the channel list, press right or use the guide button to bring up the full EPG grid, then move left into programmes that have already aired. On a channel with an archive, past entries show a small replay or archive marker, and selecting one offers playback from the start. In the channel list view, a long press on a channel name can also surface archive options depending on your TiviMate version and layout settings."
+      },
+      {
+        "type": "p",
+        "text": "Two TiviMate settings catch people out. First, under Settings and then TV Guide, the option to show past programmes or the number of past days in the guide must be long enough to cover what you want to watch; a guide trimmed to a few hours hides yesterday completely. Second, if you use the free version of TiviMate, some guide and archive conveniences sit behind the paid Premium version. The archive itself comes from the subscription, but the buttons to reach it comfortably may need the paid player features. Neither point is a Voco TV limitation, yet both get reported as one."
+      },
+      {
+        "type": "h",
+        "level": 3,
+        "text": "IPTV Smarters Pro on phones, tablets and TVs"
+      },
+      {
+        "type": "p",
+        "text": "IPTV Smarters Pro handles replay through its Live TV section and the EPG view inside it. Open Live TV, pick a category, choose the channel, and look for the guide or archive icon on the channel screen. Where the channel supports it, you can move through earlier programmes in the guide list and tap a past entry to start it. On a phone the gesture is a tap; on a TV box the same screens are driven with the remote, which feels slower but does the same job."
+      },
+      {
+        "type": "p",
+        "text": "Smarters has one quirk worth knowing. The app caches guide data aggressively, so after a server-side guide update your phone may still show yesterday's schedule with today's times. If replay entries look stale, go to Settings inside Smarters and refresh the EPG, or log out and back in with your Xtream Codes details so the app pulls a fresh guide. A fresh login also fixes the odd case where a channel you know supports archive shows no past programmes at all."
+      },
+      {
+        "type": "h",
+        "level": 3,
+        "text": "IBO Player on Samsung and LG smart TVs"
+      },
+      {
+        "type": "p",
+        "text": "IBO Player is the player many Samsung and LG owners meet first, since it installs straight from the TV app store. Catch-up there depends heavily on the playlist format you loaded. With Xtream Codes login, IBO Player can read guide and archive information from the server; with a plain M3U file, what you get depends on the tags inside that file, and archive flags are often missing. If replay matters to you on a smart TV, ask for the Xtream login when your subscription is activated rather than pasting a bare playlist link."
+      },
+      {
+        "type": "p",
+        "text": "Inside IBO Player, open the channel, bring up the programme guide for that channel, and look for past entries marked as available to play. The remote navigation is basic compared with TiviMate, and scrolling back a full day takes patience. It works, though, and for the common case, catching last night's episode or the evening news you missed, it is perfectly adequate. If the guide on your TV shows no past programmes at all, check the EPG source setting before assuming the channel has no archive."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Which channels support catch-up, and how far back?"
+      },
+      {
+        "type": "p",
+        "text": "Honesty helps here, because rival sites love to advertise a flat number of days as if it applied to every channel. It does not. Replay availability is set channel by channel. Major entertainment, news and sports channels, the BBC One and ITV end of the list in the UK, big US networks and channels such as ESPN, and popular European general channels are the most likely to carry an archive. Smaller regional channels, niche music channels, some international feeds and 24-hour loop channels often have no archive at all, because the source feed itself does not provide one."
+      },
+      {
+        "type": "p",
+        "text": "How far back you can go varies just as much. One channel may keep a generous window of several days, another may only hold the last day or so, and a third may keep nothing. Some providers market up to seven days, and on the best-supported channels that kind of window is plausible, but promising seven days on every channel would be a lie, and we would rather you hear that here than discover it during a cup final. The reliable way to know is to open the guide, scroll back on the channels you personally watch, and see where the replay markers stop."
+      },
+      {
+        "type": "p",
+        "text": "Sport deserves a special note, since it drives half the catch-up questions we hear. A [Voco TV sports channels](/blog/voco-tv-sports-channels/) lineup carries the likes of Sky Sports, TNT Sports, beIN Sports and ESPN, and big-match replays are exactly what people want after work. Archive support on sports channels is patchy in a specific way: the channel may support replay in general, yet a particular live event can be missing or shortened because of rights restrictions on that broadcast. If a league match will not replay but the studio show before it does, rights are the likely reason, not your setup."
+      },
+      {
+        "type": "p",
+        "text": "News is the opposite case. Rolling news channels archive well, and catching a bulletin from earlier in the day is one of the most dependable uses of replay. Documentaries and entertainment channels sit in the middle: flagship evening programmes usually replay fine, while daytime filler sometimes does not. Children's channels vary by country. None of this is random; it follows what each channel's source allows, which is why a flat promise would mislead you."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Catch-up vs VOD vs recording: three different things"
+      },
+      {
+        "type": "p",
+        "text": "Catch-up, video on demand and recording get lumped together, yet they solve different problems. Catch-up replays a broadcast as it aired, adverts included, inside a limited window. VOD, the movies and series library, is a catalogue you browse by title, with no adverts and no expiry tied to a broadcast time. Recording, where a player supports it, saves a copy to your own storage, which means it eats space on your Firestick or box and only captures programmes you remembered to schedule."
+      },
+      {
+        "type": "p",
+        "text": "For a missed series episode, the VOD library is usually the better first stop. Episodes there start cleanly, carry proper episode labels, and do not vanish after a few days. Our [Voco TV movies and series](/blog/voco-tv-movies-and-series/) page explains how that library is organised. Catch-up wins for things the library never carries: last night's news, a live studio show, a regional programme, a one-off documentary, or a match that has not been added as a replay title. Use each tool for what it is good at and the whole service feels bigger."
+      },
+      {
+        "type": "p",
+        "text": "Recording still has its place for people who want a file they control, for example saving a child's favourite programme for a long car journey. Just remember the trade-offs: the recording happens on your device, storage fills quickly in HD, and a box that goes to sleep mid-recording gives you half a programme. Most households find that catch-up plus the VOD library covers the missed-programme problem without any storage management at all."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Timezone and EPG offset traps"
+      },
+      {
+        "type": "p",
+        "text": "The single most common catch-up fault is a guide that is one hour out. It happens after clock changes in spring and autumn, when a TV box is set to a different timezone from the guide source, or when a player applies its own EPG offset on top of correct data. The symptom is distinctive: replay starts an hour early or late, or the programme you want appears to still be in the future and will not open. Live TV looks fine, which sends people hunting in the wrong place."
+      },
+      {
+        "type": "p",
+        "text": "Fix it in order. First, check the clock and timezone on the device itself, Firestick, Android box or smart TV, and set them to automatic. Second, open your player's EPG settings and confirm any offset is zero unless you deliberately set one. Third, refresh the guide data so the player rebuilds the schedule. Then test replay on a news channel, where programme boundaries are frequent and easy to verify. If the bulletin starts exactly at its listed time, your archive timing is healthy."
+      },
+      {
+        "type": "p",
+        "text": "Travelling creates a version of the same trap. Take a Firestick to another country, and the device may adopt local time while your guide still describes channels from home. Catch-up still works, but the guide grid shifts, and scrolling back to a programme means doing mental arithmetic. Setting the device timezone back to your home zone for the trip is the simplest cure, odd as it feels when the hotel clock says otherwise."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "When replay is missing: a calm checklist"
+      },
+      {
+        "type": "p",
+        "text": "Before you conclude that catch-up is broken, run through the boring causes, because they account for nearly every case. The checklist below is ordered the way we would work through it on a support chat, fastest checks first, so you are not reinstalling apps over a guide that simply needed refreshing."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Refresh the EPG in your player, then reopen the guide and scroll back again on the same channel.",
+          "Check the device clock and timezone are set to automatic, and clear any manual EPG offset in the player settings.",
+          "Try a second channel known for archive support, such as a major news or entertainment channel, to separate a channel problem from a player problem.",
+          "In TiviMate, confirm the guide is set to show enough past days, and remember some archive conveniences need TiviMate Premium.",
+          "In IBO Player, confirm you logged in with Xtream Codes rather than a bare M3U link, since archive flags may be missing from the file.",
+          "Search the movies and series library for the same episode or programme; a VOD copy often exists even when the broadcast archive does not.",
+          "Restart the player app fully, not just back to the home screen, so it drops cached guide data and reloads the channel list."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "If a programme still will not replay after those steps, the likely answer is that the channel does not archive it, or the window has passed. That is worth knowing plainly rather than chasing settings for an evening. Send a screenshot of the guide entry on WhatsApp and we can tell you whether that channel carries an archive at all, which saves you the guesswork."
+      },
+      {
+        "type": "h",
+        "level": 2,
+        "text": "Prices, and testing replay before you pay"
+      },
+      {
+        "type": "p",
+        "text": "Catch-up is part of the subscription rather than a paid extra, on both the Basic and Premium plans. The difference between the plans is the size of the channel and library catalogue and the picture quality ceiling, not whether replay exists. Premium carries the larger lineup, which in practice means more of the major channels that tend to support archives, so households that lean on catch-up for sport and evening drama usually feel the benefit there. The full price list is below, with multi-device options for homes running a TV in more than one room."
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "Plan",
+            "1 month",
+            "3 months",
+            "6 months",
+            "12 months"
+          ],
+          [
+            "Premium (1 device)",
+            "$19.99",
+            "$49.99",
+            "$79.99",
+            "$99.99"
+          ],
+          [
+            "Premium 12 months, 2 devices",
+            "$159.99",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Premium 12 months, 3 devices",
+            "$224.99",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Premium 12 months, 4 devices",
+            "$269.99",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Basic (1 device)",
+            "$14.99",
+            "$24.99",
+            "$39.99",
+            "$59.99"
+          ],
+          [
+            "Basic 12 months, 2 devices",
+            "$109.99",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Basic 12 months, 3 devices",
+            "$159.99",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Basic 12 months, 4 devices",
+            "$199.99",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "type": "p",
+        "text": "The sensible way to judge catch-up is on your own channels, in your own player, before money changes hands. Take the free 24-hour trial, open the guide, and scroll back on the five channels your household actually watches. Check the news, check a sports channel, check the channel your favourite series airs on. If replay markers show on the programmes you care about, you have your answer with evidence instead of advertising. Message us on WhatsApp at +212 604 034 330 with: hello voco-tv-iptv.com, I want to start my 24-hour free trial. Tell us your device too, Firestick, Samsung TV, Android box, and we will send the login format that gives your player the best shot at archive and guide data."
+      },
+      {
+        "type": "p",
+        "text": "One last expectation to set. Catch-up quality follows the channel's archive, which is sometimes a step below the live feed, particularly on older programmes or busy sports channels. Most viewers never notice on a normal television at normal distance. If you are the sort of viewer who pauses to inspect grass texture during a match, test a replayed match during the trial and decide with your own eyes. That is what the trial is for, and it beats any promise a sales page could make."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does Voco TV have catch-up TV?",
+        "a": "Yes, on supported channels. Catch-up works through the replay or archive feature in your player app: open the TV guide in TiviMate, IPTV Smarters Pro or IBO Player, scroll back to a programme that has already aired, and select it to play from the start. Availability is set channel by channel, so major news, entertainment and sports channels are the most likely to support it, while smaller or regional channels may have no archive."
+      },
+      {
+        "q": "How far back does Voco TV catch-up go?",
+        "a": "It varies by channel, and any flat number would mislead you. Some well-supported channels keep several days of archive, others hold a day or so, and some keep nothing at all. Rival sites advertise up to seven days, which is plausible on the best-supported channels but not a promise that fits every channel. The honest test is to open your guide during the free trial and scroll back on the channels you actually watch."
+      },
+      {
+        "q": "Why is replay missing on one channel but working on another?",
+        "a": "Because the archive belongs to the channel, not to your subscription as a whole. If replay works on a news channel but not on a small regional or music channel, that second channel almost certainly provides no archive. Also check the boring causes first: refresh the EPG, make sure your device clock and timezone are automatic, and clear any manual guide offset, since a guide shifted by an hour makes healthy archives look broken."
+      },
+      {
+        "q": "What is the difference between catch-up and recording?",
+        "a": "Catch-up replays a broadcast from the channel archive inside a limited window, adverts included, with nothing stored on your device. Recording saves a copy to your Firestick, box or TV storage, only for programmes you scheduled in advance, and HD recordings fill space quickly. For missed episodes, the movies and series library is often better than either, since episodes there are labelled cleanly and do not expire with a broadcast window."
+      },
+      {
+        "q": "Does catch-up work on a Firestick?",
+        "a": "Yes. On a Firestick, TiviMate gives the smoothest replay experience: open the guide, move left into programmes that have already aired, and select one on a channel with an archive marker. Make sure the guide is set to show enough past days, and note that some TiviMate guide conveniences need the Premium version of the player. IPTV Smarters Pro on the same Firestick also supports replay through its Live TV guide view."
+      }
+    ]
   }
 ]
